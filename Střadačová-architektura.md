@@ -1,0 +1,1 @@
+![](https://raw.githubusercontent.com/Pooky/arch3-projects/master/stradac-info.png)
